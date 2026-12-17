@@ -1,5 +1,0 @@
-
-PORT=3000
-NODE_ENV=development
-JWT_SECRET=praktikum_secret_lokal_ganti_nanti
-SENTRY_DSN=
